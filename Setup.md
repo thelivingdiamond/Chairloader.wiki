@@ -8,14 +8,14 @@ Chairloader was developed using Visual Studio 2019. Visual Studio 2022 or later 
 Chairloader uses vcpkg in order to install and manage some of the libraries used. 
 - Download and place [vcpkg](https://github.com/Microsoft/vcpkg) in a low level directory as per the instructions on the github page
 - Run the following commands from the directory where vcpkg is located:
+```
+./vcpkg.exe install boost:x64-windows 
+./vcpkg.exe install pugixml:x64-windows
+./vcpkg.exe install imgui[win32-binding,dx11-binding]:x64-windows
 
-`./vcpkg.exe install boost:x64-windows` (Note, this command may take up to an hour to run)
-
-`./vcpkg.exe install pugixml:x64-windows`
-
-`./vcpkg.exe install imgui[win32-binding,dx11-binding]:x64-windows`
-
-`./vcpkg.exe integrate install` 
+./vcpkg.exe integrate install
+```
+(Note, the first command may take up to an hour to run) 
 
 This will install the core necessary libraries for use with Visual Studio
 
