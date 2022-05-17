@@ -3,7 +3,7 @@
 Chairloader was developed using Visual Studio 2019. Visual Studio 2022 or later versions will likely work, but may have compatibility issues. To Begin modding ensure that you have installed Visual Studio 2019 or later **with** the C++ packages.
 
 ## External Libraries
-### VCPKG and BOOST
+### vcpkg
 
 Chairloader uses vcpkg in order to install and manage some of the libraries used. 
 - Download and place [vcpkg](https://github.com/Microsoft/vcpkg) in a low level directory as per the instructions on the github page
