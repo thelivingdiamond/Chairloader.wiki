@@ -11,6 +11,8 @@ Chairloader uses vcpkg in order to install and manage some of the libraries used
 
 `./vcpkg.exe install boost:x64-windows` (Note, this command may take up to an hour to run, but only ever needs to be run once)
 
+`./vcpkg.exe install pugixml:x64-windows`
+
 `./vcpkg.exe integrate install` 
 
 This will install the Boost libraries for use with Visual Studio
