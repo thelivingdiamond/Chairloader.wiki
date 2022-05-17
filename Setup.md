@@ -18,3 +18,7 @@ Chairloader uses vcpkg in order to install and manage some of the libraries used
 `./vcpkg.exe integrate install` 
 
 This will install the core necessary libraries for use with Visual Studio
+
+## Chairloader Libraries
+
+TODO: figure something out
