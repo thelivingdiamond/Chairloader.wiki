@@ -17,15 +17,7 @@ Chairloader uses vcpkg in order to install and manage some of the libraries used
 
 `./vcpkg.exe integrate install` 
 
-This will install the Boost libraries for use with Visual Studio
-
-### Other Libraries (ImGui, PugiXML, etc...)
-
-If you use the template project provided (coming soon), then you can skip this step. 
-
-The libraries most likely needed can be found below:
-- https://github.com/ocornut/imgui
-- https://github.com/zeux/pugixml
+This will install the core necessary libraries for use with Visual Studio
 
 PugiXML: The source and header files from the src folder (`pugixml.hpp, pugiconfig.hpp, pugixml.cpp`) can simply be added to your project directory and included in your visual studio project. To use simply add `#include "pugixml.hpp"` to your code. 
 
