@@ -9,7 +9,7 @@ Chairloader uses vcpkg in order to install and manage some of the libraries used
 - Download and place [vcpkg](https://github.com/Microsoft/vcpkg) in a low level directory as per the instructions on the github page
 - Run the following commands from the directory where vcpkg is located:
 
-`./vcpkg.exe install boost` (Note, this command may take up to an hour to run, but only ever needs to be run once)
+`./vcpkg.exe install boost:x64-windows` (Note, this command may take up to an hour to run, but only ever needs to be run once)
 
 `./vcpkg.exe integrate install` 
 
