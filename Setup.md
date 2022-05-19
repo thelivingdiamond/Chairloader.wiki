@@ -12,6 +12,7 @@ Chairloader uses vcpkg in order to install and manage some of the libraries used
 ./vcpkg.exe install boost:x64-windows 
 ./vcpkg.exe install pugixml:x64-windows
 ./vcpkg.exe install imgui[win32-binding,dx11-binding]:x64-windows
+./vcpkg.exe install detours:x64-windows
 
 ./vcpkg.exe integrate install
 ```
