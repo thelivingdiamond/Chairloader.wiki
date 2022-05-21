@@ -6,7 +6,7 @@ Chairloader was developed using Visual Studio 2019. Visual Studio 2022 or later 
 ### vcpkg
 
 Chairloader uses vcpkg in order to install and manage some of the libraries used. 
-- Download and place [vcpkg](https://github.com/Microsoft/vcpkg) in a low level directory as per the instructions on the github page
+- Download and install [vcpkg](https://github.com/Microsoft/vcpkg) in a low level directory_** as per the instructions on the github page**_
 - Run the following commands from the directory where vcpkg is located:
 ```
 ./vcpkg.exe install boost:x64-windows 
