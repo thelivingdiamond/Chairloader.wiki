@@ -1,4 +1,7 @@
-# Visual Studio and Libraries
+
+# OUTDATED AND IRRELEVANT, PLEASE WAIT FOR UPDATED DOCS
+
+### Visual Studio and Libraries
 ## Visual Studio installation
 Chairloader was developed using Visual Studio 2019. Visual Studio 2022 or later versions will likely work, but may have compatibility issues. To Begin modding ensure that you have installed Visual Studio 2019 or later **with** the C++ packages.
 
