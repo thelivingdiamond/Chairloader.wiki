@@ -21,7 +21,7 @@ This is where mods that were released before Chairloader will go. They are typic
 
 
 ## Proper file structure for a Chairloader mod
-A chairloader mod is differentiated by having a `ModInfo.xml` and has the ability to contain a DLL file that will be loaded. The current example `ModInfo.xml' can be found in the Examples folder in the latest release. A default config file should also be provided. The appropriate file structure is as follows:
+A chairloader mod is differentiated by having a `ModInfo.xml` and has the ability to contain a DLL file that will be loaded. The current example `ModInfo.xml` can be found in the Examples folder in the latest release. A default config file should also be provided. The appropriate file structure is as follows:
 
 ![image](https://user-images.githubusercontent.com/11778849/188017576-d854b1ea-c0ed-4684-8721-82f066eaef58.png)
 
