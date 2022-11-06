@@ -1,0 +1,1 @@
+This is a WIP wiki page for how to setup your mod project files with Visual Studio or CLion!
