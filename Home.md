@@ -7,4 +7,4 @@ This is the place to find all documentation for anyone who is interested in deve
 
 See the below sections to get started:
 1. [Setup Chairloader](https://github.com/thelivingdiamond/ChairLoader/wiki/Setup)
-2. [Setup Mod Project](https://github.com/thelivingdiamond/Chairloader/wiki/Mod-Setup)
+2. [Setup Your Mod Project](https://github.com/thelivingdiamond/Chairloader/wiki/Mod-Setup)
