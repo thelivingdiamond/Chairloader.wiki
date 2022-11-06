@@ -1,8 +1,8 @@
 # Development Environment Setup
-**1. [Setup Chairloader Project](https://github.com/thelivingdiamond/ChairLoader/wiki/Setup)**
+**1. [Setup Chairloader Project](https://github.com/thelivingdiamond/Chairloader/wiki/Chairloader-Build-Setup)**
 
 
-**2. [Setup Your Mod Project](https://github.com/thelivingdiamond/Chairloader/wiki/Mod-Setup)**
+**2. [Setup Your Mod Project](https://github.com/thelivingdiamond/Chairloader/wiki/Mod-Build-Setup)**
 # DLL Documentation
 
 # Mod Manager Documentation
