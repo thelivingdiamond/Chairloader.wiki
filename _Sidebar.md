@@ -4,4 +4,4 @@
 # DLL Documentation
 
 # Mod Manager Documentation
-- ### [Config Files](https://github.com/thelivingdiamond/Chairloader)
+- ### [Config Files](https://github.com/thelivingdiamond/Chairloader/wiki/Config-Files)
