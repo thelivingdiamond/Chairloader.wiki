@@ -2,6 +2,9 @@ Command Line Options
 ======================
 This page lists all known command line options for Chairloader and Prey.
 
+1. [Chairloader](#chairloader)
+2. [Engine](#engine)
+
 Chairloader
 -------------
 These options can be added to `Prey.exe` command line. In Steam, they can be set in *Properties -> Launch Options*.
@@ -25,7 +28,7 @@ found in CRYENGINE 5 source code and were not tested with Prey.
 
 | Option name | Description |
 |-------------|-------------|
-| +command_name command_arg | **Not Tested** Executes the command when the game is started. |
+| +command_name command_arg | **Not Tested** Executes the console command when the game is started. |
 | -epicuserid | Set by Epic Games Store launcher. Influences the save game path. |
 | -nomouse | **Not Tested** Disables mouse input, only leaving keyboard and gamepads. |
 | -autodetect | **Not Tested** Forces the game to auto-adjust graphics settings to match the hardware. |
