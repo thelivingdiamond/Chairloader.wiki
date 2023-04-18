@@ -12,7 +12,7 @@ These options can be added to `Prey.exe` command line. In Steam, they can be set
 | Option name | Description |
 |-------------|-------------|
 | -chair_mods_path <path to a directory> | Overrides the path to Mods directory. |
-| -nodevmode | Forcefully disables engine's developer mode, even in Debug builds. Overrides *-devmode*. |
+| -nodevmode | Forcefully disables engine's developer mode, even in Debug builds. Overrides `-devmode`. |
 | -devmode | Enables the engine's developer mode. Automatically set in Debug builds. Enables asserts in Release builds. |
 | -trainer | Enables trainer functionality. Requires `-devmode`. |
 | -editor | Enables the In-Game Editor for mod development. |
