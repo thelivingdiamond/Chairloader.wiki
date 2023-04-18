@@ -1,0 +1,32 @@
+Command Line Options
+======================
+This page lists all known command line options for Chairloader and Prey.
+
+Chairloader
+-------------
+These options can be added to `Prey.exe` command line. In Steam, they can be set in *Properties -> Launch Options*.
+
+| Option name | Description |
+|-------------|-------------|
+| -chair_mods_path <path to a directory> | Overrides the path to Mods directory. |
+| -nodevmode | Forcefully disables engine's developer mode, even in Debug builds. Overrides *-devmode*. |
+| -devmode | Enables the engine's developer mode. Automatically set in Debug builds. Enables asserts in Release builds. |
+| -trainer | Enables trainer functionality. Requires `-devmode`. |
+| -editor | Enables the In-Game Editor for mod development. |
+| -noaudio | Disables the engine's audio subsystem. Breaks all dialog triggers and hard-locks story progression. Reduces start up time by 10 seconds. |
+| -renderdoc | The engine will wait for 10 seconds until RenderDoc is injected. |
+| -shadersdebug | (When shader compiler is enabled) Sets the value of `r_shadersdebug`. |
+| -shaderthreads | (When shader compiler is enabled) Sets the number of threads to use to compile shaders. |
+
+Engine
+--------
+These can be used in the same way as Chairloader's options. Some of these were
+found in CRYENGINE 5 source code and were not tested with Prey.
+
+| Option name | Description |
+|-------------|-------------|
+| +command_name command_arg | **Not Tested** Executes the command when the game is started. |
+| -epicuserid | Set by Epic Games Store launcher. Influences the save game path. |
+| -nomouse | **Not Tested** Disables mouse input, only leaving keyboard and gamepads. |
+| -autodetect | **Not Tested** Forces the game to auto-adjust graphics settings to match the hardware. |
+| -norandom | **Not Tested** Seeds all PRNGs with constant seed of 0. |
