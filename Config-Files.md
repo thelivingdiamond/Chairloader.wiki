@@ -85,6 +85,8 @@ When creating xml files, it is often useful to have xml attributes that are conf
 ### Lua Syntax and Expressions
 The Lua runs in a sandboxed environment that prohibits writing to global variables. This means that config values are constant values that cannot be changed during the merging process. When evaluating an expression, it is expected it will return a value, which is then passed back to the program and into the XML file. If there is no return statement present, then the evaluated Lua expression is: `return ( yourExpressionHere )`. If you would like to perform more complicated operations, you may instead include your own return statement in your expression.
 
+Some of the advantages of this approach is the ability to use operations in your expressions. This means you can use things like boolean operators to combine expressions, comparison operators to test conditions, and more. Math, string concatenation, all of that is possible with just a little bit of Lua knowledge.
+
 ## Variable Access
 In Attribute Wildcards all variables are stored according to a combination of the mod path and the xml path inside the config file. If the config variable comes from your mod, you only have to put the xml path, which is often just the name of the config node, i.e. just the global variable `valueName`. Nested nodes are accessible as `XmlNode1.Value`. If you are referring to an external mod, the variables are available as `G.ModName.value`.
 
