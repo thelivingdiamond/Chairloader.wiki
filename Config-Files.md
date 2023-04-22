@@ -1,5 +1,5 @@
 # Config Files
-This is about how to setup and handle mod configuration files. This includes details for users and devs, so make sure to jump to the section you're looking for. 
+This is about how to setup and handle mod configuration files. 
 
 ## Config Files and Default Config Files
 Config files are very important for more advanced modding. When your mod is loaded into ChairManager, it attempts to locate a default mod config. This process looks for a file in your root mod directory with the corresponding name. This name should be: `YourModName_default.xml`. If this file is present, it will be copied to the config directory. If it is not, then a default blank file will be created in the config directory. 
@@ -83,7 +83,7 @@ When creating xml files, it is often useful to have xml attributes that are conf
 3. While uint64 and int64 are usable in C++, due to Lua limitations they are passed as strings, so they're not usable for calculations easily. 
 
 ### Lua Syntax and Expressions
-The Lua runs in a sandboxed environment that prohibits writing to global variables. This means that config values are constant values that cannot be changed during the merging process. When evaluating an expression, it is expected it will return a value, which is then passed back to the program and into the XML file. If there is no return statement present, then the evaluated Lua expression is: `return ( yourExpressionHere )`. If you would instead like to perform more complicated operations, you may instead include your own return statement in your expression.
+The Lua runs in a sandboxed environment that prohibits writing to global variables. This means that config values are constant values that cannot be changed during the merging process. When evaluating an expression, it is expected it will return a value, which is then passed back to the program and into the XML file. If there is no return statement present, then the evaluated Lua expression is: `return ( yourExpressionHere )`. If you would like to perform more complicated operations, you may instead include your own return statement in your expression.
 
 ## Variable Access
 In Attribute Wildcards all variables are stored according to a combination of the mod path and the xml path inside the config file. If the config variable comes from your mod, you only have to put the xml path, which is often just the name of the config node, i.e. just the global variable `valueName`. Nested nodes are accessible as `XmlNode1.Value`. If you are referring to an external mod, the variables are available as `G.ModName.value`.
