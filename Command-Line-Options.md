@@ -13,6 +13,7 @@ These options can be added to `Prey.exe` command line. In Steam, they can be set
 | Option name | Description |
 |-------------|-------------|
 | -nochair | Disable Chairloader and Mod DLLs. |
+| -nopatches | Disable optional patches for troubleshooting. |
 | -chair_mods_path \<path to a directory\> | Overrides the path to Mods directory. |
 | -nodevmode | Forcefully disables engine's developer mode, even in Debug builds. Overrides `-devmode`. |
 | -devmode | Enables the engine's developer mode. Automatically set in Debug builds. Enables asserts in Release builds. |
