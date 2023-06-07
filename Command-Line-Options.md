@@ -23,6 +23,7 @@ These options can be added to `Prey.exe` command line. In Steam, they can be set
 | -renderdoc | The engine will wait for 10 seconds until RenderDoc is injected. |
 | -shadersdebug \<int\> | (When shader compiler is enabled) Sets the value of `r_shadersdebug`. |
 | -shaderthreads \<int\> | (When shader compiler is enabled) Sets the number of threads to use to compile shaders. |
+| -lua_storedebug \<int\> | Enables (1) or disables (0) Lua debug output. Disabled by default in normal mode, enabled in dev mode. |
 
 Engine
 --------
