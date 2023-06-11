@@ -5,6 +5,7 @@ CRYENGINE includes a Lua 5.1.1-rc4 interpreter (from 2006) for entity scripting.
 **Relevant resources:**
 - [Lua Scripting - CRYENGINE Technical Documentation](https://docs.cryengine.com/display/CEPROG/Lua+Scripting)
 - [Script Entity - CRYENGINE Technical Documentation](https://docs.cryengine.com/display/CEPROG/Script+Entity)
+- [Creating a New Entity Class - CRYENGINE Technical Documentation](https://docs.cryengine.com/display/CEPROG/Creating+a+New+Entity+Class)
 - [Entity script examples - bare-minimum-cryengine3](https://github.com/CapsAdmin/bare-minimum-cryengine3/tree/master/game/Game/Scripts/Entities)
 
 **Table of Contents:**
