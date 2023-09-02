@@ -9,5 +9,8 @@
    2. [Setup Your Mod Project](https://github.com/thelivingdiamond/Chairloader/wiki/Mod-Build-Setup)
    3. [Engine Source Code](https://github.com/thelivingdiamond/Chairloader/wiki/Engine-Source-Code)
 
+# Preditor
+1. [Architecture Overview](https://github.com/thelivingdiamond/Chairloader/wiki/Preditor-Architecture-Overview)
+
 # Mod Manager Documentation
 - [Config Files](https://github.com/thelivingdiamond/Chairloader/wiki/Config-Files)
