@@ -16,7 +16,7 @@ Preditor functions by patching and loading the game engine (`PreyDll.dll`).
 ## Modules
 Preditor is split into quite a large number of modules. Each module is a static library that implements a set of interfaces. Interfaces themselves are declared in the Common module.
 
-Preditor uses a primitive form of dependency injection via static factory methods, which are implemented in the module:
+Preditor uses a primitive form of inversion of control via static factory methods, which are implemented in the module:
 
 ```cpp
 // Common/Preditor/IExample.h
