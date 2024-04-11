@@ -3,9 +3,10 @@
 
 # Modding Guide
 1. [Getting Started](Modding-Guide-‐-Getting-Started)
-1. Lua Modding
+2. [Modding Tools](Modding-Guide-‐-Modding-Tools)
+3. Lua Modding
    1. [Introduction](https://github.com/thelivingdiamond/Chairloader/wiki/Lua-Modding-Introduction)
-2. C++ Modding
+4. C++ Modding
    1. [Setup Chairloader Project](https://github.com/thelivingdiamond/Chairloader/wiki/Chairloader-Build-Setup)
    2. [Setup Your Mod Project](https://github.com/thelivingdiamond/Chairloader/wiki/Mod-Build-Setup)
    3. [Engine Source Code](https://github.com/thelivingdiamond/Chairloader/wiki/Engine-Source-Code)
