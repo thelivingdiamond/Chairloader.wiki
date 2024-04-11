@@ -2,6 +2,7 @@
 1. [Command Line Options](https://github.com/thelivingdiamond/Chairloader/wiki/Command-Line-Options)
 
 # Modding Guide
+1. [Getting Started](Modding-Guide-‐-Getting-Started)
 1. Lua Modding
    1. [Introduction](https://github.com/thelivingdiamond/Chairloader/wiki/Lua-Modding-Introduction)
 2. C++ Modding
