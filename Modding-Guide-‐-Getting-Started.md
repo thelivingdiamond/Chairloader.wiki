@@ -130,12 +130,12 @@ Now that you have a mod, you can start modifying files. As an example, let's mak
     ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/5e37fb8a-c6a8-43f6-aa58-d8b8d81ef91a)
 12. Create the folders `Ark/SignalSystem` and create an empty file named `Packages.xml`  
     ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/1c1927bc-c5fa-4b6c-8817-fe25983aec49)
-13. Copy and paste the root objects from the original file. Don't forget to close the `<signals>` tag.  
-    ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/9def7673-4473-4092-abce-b873c4d46c90)
+13. Copy and paste the root objects from the original file. Don't forget to close the `<packages>` tag.  
+    ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/6b85d750-96e9-4cf6-b2ad-02464ab52436)
 14. Copy and paste the element for package with ID `7745561655334079461`  
-    ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/1036cc14-36a2-4eb9-821c-10f04ae1ee0b)
+    ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/7cb8d1fb-38b6-47af-abe2-4ac949814765)
 15. Change the value to something else. In this case, `10` (1 hp).  
-    ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/6f2bbc8f-0531-4754-9558-c6ccdb54b2bc)
+    ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/f7c5e70d-b8e0-4f99-93c0-ff89978bc67a)
 16. Save the file by pressing `Ctrl+S`
 17. Apply the changes in the game:
     - Preditor: Restart Predtior. It will merge the files automatically.
