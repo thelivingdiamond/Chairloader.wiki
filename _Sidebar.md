@@ -4,12 +4,14 @@
 # Modding Guide
 1. [Getting Started](Modding-Guide-‐-Getting-Started)
 2. [Modding Tools](Modding-Guide-‐-Modding-Tools)
-3. Lua Modding
-   1. [Introduction](https://github.com/thelivingdiamond/Chairloader/wiki/Lua-Modding-Introduction)
+3. XML Modding
+   1. [Basic Mod](XML-Modding-‐-Basic-Mod)
 4. C++ Modding
-   1. [Setup Chairloader Project](https://github.com/thelivingdiamond/Chairloader/wiki/Chairloader-Build-Setup)
-   2. [Setup Your Mod Project](https://github.com/thelivingdiamond/Chairloader/wiki/Mod-Build-Setup)
-   3. [Engine Source Code](https://github.com/thelivingdiamond/Chairloader/wiki/Engine-Source-Code)
+   1. [Setup Chairloader Project](Chairloader-Build-Setup)
+   2. [Setup Your Mod Project](Mod-Build-Setup)
+   3. [Engine Source Code](Engine-Source-Code)
+5. Lua Modding
+   1. [Introduction](Lua-Modding-Introduction)
 
 # Preditor
 1. [Architecture Overview](https://github.com/thelivingdiamond/Chairloader/wiki/Preditor-Architecture-Overview)
