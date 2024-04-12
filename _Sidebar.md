@@ -1,3 +1,5 @@
+1. [Home](home)
+
 # User Guide
 1. [Command Line Options](https://github.com/thelivingdiamond/Chairloader/wiki/Command-Line-Options)
 
