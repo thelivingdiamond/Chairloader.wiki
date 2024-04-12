@@ -62,3 +62,6 @@ Example:
         fileModel="Objects/characters/Aliens/Mimic/TopHat/Mimic_top_hat.cdf"/>
 </EntityPrototype>
 ```
+
+## Remove Node (ch:remove)
+If `ch:remove` is true, the node would be removed from the XML file when merging.
