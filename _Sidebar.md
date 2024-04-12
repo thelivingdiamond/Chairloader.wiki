@@ -6,6 +6,7 @@
 2. [Modding Tools](Modding-Guide-‐-Modding-Tools)
 3. XML Modding
    1. [Basic Mod](XML-Modding-‐-Basic-Mod)
+   2. [Meta Sequences](XML-Modding-‐-Meta-Sequences)
 4. C++ Modding
    1. [Building Chairloader](DLL-Modding-‐-Building-Chairloader)
    2. [Mod Project Setup](DLL-Modding-‐-Mod-Project-Setup)
