@@ -8,7 +8,7 @@
    1. [Basic Mod](XML-Modding-‐-Basic-Mod)
 4. C++ Modding
    1. [Building Chairloader](DLL-Modding-‐-Building-Chairloader)
-   2. [Setup Your Mod Project](Mod-Build-Setup)
+   2. [Mod Project Setup](DLL-Modding-‐-Mod-Project-Setup)
    3. [Engine Source Code](Engine-Source-Code)
 5. Lua Modding
    1. [Introduction](Lua-Modding-Introduction)
