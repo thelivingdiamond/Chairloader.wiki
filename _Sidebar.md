@@ -1,7 +1,8 @@
 1. [Home](home)
 
 # User Guide
-1. [Command Line Options](https://github.com/thelivingdiamond/Chairloader/wiki/Command-Line-Options)
+1. [Command Line Options](Command-Line-Options)
+2. [Steam Deck/Linux Guide](Steam-Deck-and-Linux-Installation-Guide)
 
 # Modding Guide
 1. [Getting Started](Modding-Guide-‐-Getting-Started)
