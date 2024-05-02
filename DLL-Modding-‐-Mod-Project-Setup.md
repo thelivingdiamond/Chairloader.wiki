@@ -15,8 +15,9 @@ This article will show you how to setup a C++ mod project.
 1. Create folder named `_build` in your mod folder
 2. Open CMake GUI
 3. Configure CMake similarly to [Building Chairloader](DLL-Modding-‐-Building-Chairloader)
-4. Set `YOUR_MOD_DLL_PATH` to the same folder as your mod. This will place the DLL file in there automatically.
-5. Press "Configure", "Generate", "Open Project"
+4. Set `MOD_DLL_PATH` to the same folder as your mod. This will place the DLL file in there automatically.
+5. Set `CHAIRLOADER_COMMON_PATH` to `[path to Chairloader source code]/Common`
+6. Press "Configure", "Generate", "Open Project"
 
 ## Step 3. Configuring debugging settings
 This is still WIP. Here's the basics.
