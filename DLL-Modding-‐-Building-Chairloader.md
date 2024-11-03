@@ -47,7 +47,7 @@ You must install the following software:
 9. Specify the Toolchain file: `path_to_vcpkg/scripts/buildsystems/vcpkg.cmake`  
    ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/d1ca2a6f-9747-4ba0-95d2-e50e1017c453)
 10. Press Finish.
-11. Wait for all dependencies to download and build. This may take up to 30 minutes but it will only happen once.
+11. Wait for all dependencies to download and build. This may take up to 10 minutes but it will only happen once.
 12. You should see something like this:  
     ![image](https://github.com/thelivingdiamond/Chairloader/assets/20199236/5c2173c6-1090-48cd-a06b-2e2c30fab332)
 13. Set `PREY_DLL_DIR` to where `PreyDll.dll` is.  
