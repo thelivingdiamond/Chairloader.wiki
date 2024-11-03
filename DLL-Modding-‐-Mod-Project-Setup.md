@@ -27,11 +27,11 @@ This is still WIP. Here's the basics.
 3. "Configuration Properties" -> "Debugging"
 4. When using Preditor, set:
    - "Command": path to Preditor.exe
-   - "Command Arguments": `-- --noaudio` (this will speed up loading considerably)
+   - "Command Arguments": `-- -noaudio` (this will speed up loading considerably)
    - "Working directory": folder with Preditor.exe
 5. When using normal game, set:
    - "Command": path to Prey.exe
-   - "Command Arguments": `--noaudio` (this will speed up loading considerably)
+   - "Command Arguments": `-noaudio` (this will speed up loading considerably)
    - "Working directory": folder with Prey.exe
 6. Set the mod project as Startup Project
 7. Debug -> Launch
