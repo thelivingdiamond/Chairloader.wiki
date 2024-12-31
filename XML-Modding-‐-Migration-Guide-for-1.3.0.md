@@ -3,7 +3,7 @@ Chairloader 1.3.0 uses new XML Merging v3, which breaks compatibility with old m
 
 ## Common steps
 1. Remove all `ch:patch_mode`.  
-   This mode is now the default. If you need the non-patch behavior, set `ch:action="replace"`.
+   This mode is now the default. If you need the old behavior without `ch:patch_mode="true"` (replace the entire node), set `ch:action="replace"`.
 2. Replace `ch:apply_if` with `ch:applyIf`.  
    Attribute was renamed for consistency.
 3. Replace `ch:remove="true"` with `ch:action="delete"`.  
