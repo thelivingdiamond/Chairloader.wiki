@@ -12,6 +12,7 @@
    2. [Meta Sequences](XML-Modding-‐-Meta-Sequences)
    3. [Level Patching](XML-Modding-‐-Level-Patching)
    4. [Migration Guide for 1.3.0](XML-Modding-‐-Migration-Guide-for-1.3.0)
+   6. [Legacy Mod Conversion](XML-Modding-‐-Legacy-Mod-Conversion)
 4. C++ Modding
    1. [Building Chairloader](DLL-Modding-‐-Building-Chairloader)
    2. [Mod Project Setup](DLL-Modding-‐-Mod-Project-Setup)
