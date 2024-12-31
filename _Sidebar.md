@@ -11,7 +11,7 @@
    1. [Basic Mod](XML-Modding-‐-Basic-Mod)
    2. [Meta Sequences](XML-Modding-‐-Meta-Sequences)
    3. [Level Patching](XML-Modding-‐-Level-Patching)
-   4. [Migration Guide](XML-Modding-‐-Migration-Guide)
+   4. [Migration Guide for 1.3.0](XML-Modding-‐-Migration-Guide-for-1.3.0)
 4. C++ Modding
    1. [Building Chairloader](DLL-Modding-‐-Building-Chairloader)
    2. [Mod Project Setup](DLL-Modding-‐-Mod-Project-Setup)
