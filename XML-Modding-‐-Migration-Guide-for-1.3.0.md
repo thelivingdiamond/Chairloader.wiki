@@ -1,4 +1,4 @@
-# Migration Guide (v3)
+# Migration Guide for 1.3.0
 Chairloader 1.3.0 uses new XML Merging v3, which breaks compatibility with old mods. This article guides you how to upgrade your mod to XML Merging v3.
 
 ## Common steps
